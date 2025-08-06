@@ -10,4 +10,8 @@ class InternetBankingApiGatewayApplicationTests {
     void contextLoads() {
     }
 
+    @Test
+    void testapi() {
+    }
+
 }
